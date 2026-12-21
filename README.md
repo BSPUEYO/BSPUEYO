@@ -7,6 +7,7 @@ I build production software with an AI-driven workflow: LLM coding agents (Claud
 - **Torch Orchestrator** — local-first desktop command center for AI coding agents (Electron, React, TypeScript, agent bridge, MSIX) → torchorchestrator.com
 - **Supercell-AG** — WhatsApp AI agent with RAG, queues and billing
 - **roles-api** — Fastify + TypeScript REST API with CI security scanning (Semgrep, gitleaks)
+📄 [Read the full case studies](CASE-STUDIES.md)
 
 ## Stack
 TypeScript · React · Next.js · Node.js · Electron · PostgreSQL · Supabase · Redis · RabbitMQ · Cloudflare · OpenAI API · MCP · n8n · Vitest · Playwright · Docker
